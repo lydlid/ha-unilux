@@ -1,0 +1,47 @@
+{
+  "selector": {
+    "connection_mode": {
+      "options": {
+        "remote": "Cloud",
+        "local": "Local"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add Unilux Thermostat",
+        "description": "Enter the device ID of the thermostat.\n\nChoose **Cloud** to connect via the Unilux servers — no extra setup needed.\nChoose **Local** to connect via your own MQTT broker (requires DNS configuration).",
+        "data": {
+          "device_id": "Device ID",
+          "connection_mode": "Connection mode"
+        },
+        "data_description": {
+          "device_id": "You can find this from the thermostat."
+        }
+      },
+      "local_broker": {
+        "title": "Local broker address",
+        "description": "Enter the hostname or IP of your MQTT broker.\n\nThe thermostat must have a DNS override so that `mqapi.uniluxthermostat.com` resolves to this address. The broker must accept anonymous connections.",
+        "data": {
+          "broker_host": "Broker hostname / IP"
+        },
+        "data_description": {
+          "broker_host": "e.g. 192.168.1.100 or mqtt.home.local"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Unilux Thermostat discovered",
+        "description": "Found **{device_id}** at {host}.\n\nChoose **Cloud** to connect via the Unilux servers — no extra setup needed.\nChoose **Local** if you have a local MQTT broker and DNS override. Enter the broker address only if selecting Local.",
+        "data": {
+          "connection_mode": "Connection mode",
+          "broker_host": "Local broker hostname/IP (leave blank for cloud mode)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "not_unilux_device": "Discovered device is not a Unilux thermostat."
+    }
+  }
+}

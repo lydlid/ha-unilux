@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Reverse engineering notes / packet captures (not for distribution)
+reverse_engineering.md
+captured/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/scheduled_tasks.lock

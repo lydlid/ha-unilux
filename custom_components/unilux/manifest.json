@@ -1,0 +1,12 @@
+{
+  "domain": "unilux",
+  "name": "Unilux Thermostat",
+  "version": "0.2.0",
+  "documentation": "https://github.com/lydlid/ha-unilux",
+  "dependencies": ["zeroconf"],
+  "zeroconf": [{"type": "_http._tcp.local.", "name": "Universe-"}],
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "cloud_push",
+  "config_flow": true
+}
